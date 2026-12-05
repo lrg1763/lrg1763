@@ -7,29 +7,29 @@
 
 ### **Системы, сети и скрипты**
 <p>
-  <img src="assets/linux.svg" alt="Linux" />
-  <img src="assets/bash.svg" alt="Bash" />
-  <img src="assets/python.svg" alt="Python" />
-  <img src="assets/nginx.svg" alt="Nginx" />
+  <img src="assets/linux.png" alt="Linux" />
+  <img src="assets/bash.png" alt="Bash" />
+  <img src="assets/python.png" alt="Python" />
+  <img src="assets/nginx.png" alt="Nginx" />
 </p>
 
 ### **DevOps и инфраструктура**
 <p>
-  <img src="assets/docker.svg" alt="Docker" />
-  <img src="assets/kubernetes.svg" alt="Kubernetes" />
-  <img src="assets/git.svg" alt="Git" />
-  <img src="assets/github.svg" alt="GitHub" />
-  <img src="assets/githubactions.svg" alt="GitHub Actions" />
-  <img src="assets/terraform.svg" alt="Terraform" />
-  <img src="assets/ansible.svg" alt="Ansible" />
+  <img src="assets/docker.png" alt="Docker" />
+  <img src="assets/kubernetes.png" alt="Kubernetes" />
+  <img src="assets/git.png" alt="Git" />
+  <img src="assets/github.png" alt="GitHub" />
+  <img src="assets/githubactions.png" alt="GitHub Actions" />
+  <img src="assets/terraform.png" alt="Terraform" />
+  <img src="assets/ansible.png" alt="Ansible" />
 </p>
 
 ### **Мониторинг и данные**
 <p>
-  <img src="assets/prometheus.svg" alt="Prometheus" />
-  <img src="assets/grafana.svg" alt="Grafana" />
-  <img src="assets/postgresql.svg" alt="PostgreSQL" />
-  <img src="assets/redis.svg" alt="Redis" />
+  <img src="assets/prometheus.png" alt="Prometheus" />
+  <img src="assets/grafana.png" alt="Grafana" />
+  <img src="assets/postgresql.png" alt="PostgreSQL" />
+  <img src="assets/redis.png" alt="Redis" />
 </p>
 
 ---
