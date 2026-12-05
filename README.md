@@ -1,32 +1,25 @@
 <h1 align="center">Привет, я Максим!</h1>
-<h3 align="center">Fullstack Developer | Постоянно учусь и создаю крутые вещи</h3>
+<h3 align="center">Support Engineer | Изучаю DevOps, Linux и инфраструктуру</h3>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=lrg1763&color=blueviolet" alt="Profile views" />
-  <a href="https://github.com/lrg1763?tab=followers">
-    <img src="https://img.shields.io/github/followers/lrg1763?label=Followers&style=social&logo=github" alt="GitHub followers" />
-  </a>
+---
+
+## Технологический стек, который я активно изучаю
+
+### **Системы, сети и скрипты**
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,bash,python,nginx" alt="Systems and scripting" />
+</p>
+
+### **DevOps и инфраструктура**
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,git,github,githubactions,terraform,ansible" alt="DevOps technologies" />
+</p>
+
+### **Мониторинг и данные**
+<p>
+  <img src="https://skillicons.dev/icons?i=prometheus,grafana,postgresql,redis" alt="Monitoring and databases" />
 </p>
 
 ---
 
-##  Технологический стек который я активно изучаю
-
-### **Frontend**
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react" alt="Frontend technologies" />
-</p>
-
-### **Backend & Databases**
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,python,postgresql" alt="Backend technologies" />
-</p>
-
-### **Tools & Other**
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,figma,vscode,docker,linux" alt="Tools" />
-</p>
-
----
-
-
+<p align="center"><i>Учусь каждый день: поддержка -> диагностика -> автоматизация -> DevOps</i></p>
