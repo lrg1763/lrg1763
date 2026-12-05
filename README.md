@@ -5,13 +5,13 @@
 
 ## Технологический стек, который я активно изучаю
 
-Системы, сети и скрипты:
+Системы, сети и скрипты:  
 Linux · Bash · Python · Nginx
 
-DevOps и инфраструктура:
+DevOps и инфраструктура:  
 Docker · Kubernetes · Git · GitHub · GitHub Actions · Terraform · Ansible
 
-Мониторинг и данные:
+Мониторинг и данные:  
 Prometheus · Grafana · PostgreSQL · Redis
 
 ---
